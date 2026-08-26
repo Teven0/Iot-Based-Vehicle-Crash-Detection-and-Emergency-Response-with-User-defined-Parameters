@@ -44,7 +44,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBiBqhrJjVtx1aiv2ytjBgI0uRwCC0EUtY',
+    apiKey: 'your api',
     appId: '1:225175062349:web:e47f48e5bb4f5534459904',
     messagingSenderId: '225175062349',
     projectId: 'safetyapp-ff208',
