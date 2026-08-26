@@ -54,7 +54,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyCj8aFLUmEtgU8vShiobkyutRwwCOLXGt0',
+    apiKey: 'your api',
     appId: '1:225175062349:android:7c99542a0515f517459904',
     messagingSenderId: '225175062349',
     projectId: 'safetyapp-ff208',
@@ -62,7 +62,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCm5cjhHsX7fxOqaQCpVs92zfEPH0zylos',
+    apiKey: 'your api',
     appId: '1:225175062349:ios:2b81c6f7a4377b30459904',
     messagingSenderId: '225175062349',
     projectId: 'safetyapp-ff208',
@@ -71,7 +71,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBiBqhrJjVtx1aiv2ytjBgI0uRwCC0EUtY',
+    apiKey: 'your api',
     appId: '1:225175062349:web:5bc674bebb9c9dfb459904',
     messagingSenderId: '225175062349',
     projectId: 'safetyapp-ff208',
